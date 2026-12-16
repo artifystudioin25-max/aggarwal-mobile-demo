@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Aggarwal Mobile and Electronic — Ratia</title>
+<meta name="description" content="Aggarwal Mobile and Electronic, Ratia — mobile, accessories aur electronics. WhatsApp par pehle poochho, phir shop par aao." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+    color:#f4f7ff;
+    background:#070b1d;
+    overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  button,a,input{min-height:44px}
+  a{color:inherit;text-decoration:none}
+  /* ---------- background ---------- */
+  .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:
+    radial-gradient(900px 600px at 85% -10%,#1d3fae 0%,transparent 60%),
+    radial-gradient(800px 560px at -10% 30%,#0b6e6e 0%,transparent 55%),
+    radial-gradient(700px 700px at 60% 110%,#5b21b6 0%,transparent 55%),
+    linear-gradient(160deg,#070b1d 0%,#0a1230 55%,#070b1d 100%);}
+  .orb{position:absolute;border-radius:50%;filter:blur(46px);opacity:.62}
+  .orb1{width:340px;height:340px;right:-70px;top:90px;background:radial-gradient(circle at 32% 30%,#7dd3fc,#2563eb 62%,transparent 72%)}
+  .orb2{width:260px;height:260px;left:-80px;top:520px;background:radial-gradient(circle at 32% 30%,#5eead4,#0d9488 62%,transparent 72%)}
+  .orb3{width:300px;height:300px;right:-90px;top:1250px;background:radial-gradient(circle at 32% 30%,#c4b5fd,#7c3aed 62%,transparent 72%)}
+  .orb4{width:220px;height:220px;left:-60px;top:2050px;background:radial-gradient(circle at 32% 30%,#fda4af,#e11d48 62%,transparent 72%);opacity:.55}
+  .grid-lines{position:absolute;inset:0;background:
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:56px 56px;
+    mask-image:linear-gradient(180deg,black 0%,transparent 55%);}
+  /* ---------- glass ---------- */
+  .glass{
+    background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.05));
+    border:1px solid rgba(255,255,255,.22);
+    backdrop-filter:blur(18px) saturate(150%);
+    -webkit-backdrop-filter:blur(18px) saturate(150%);
+    box-shadow:0 18px 44px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.28);
+    border-radius:24px;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* ---------- nav ---------- */
+  header{position:sticky;top:12px;z-index:50;padding:12px 16px 0}
+  .nav{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px 12px 10px 18px;border-radius:20px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .brand .brand-mark{flex:0 0 auto;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;line-height:1;color:#fff;
+    background:linear-gradient(140deg,#38bdf8,#2563eb 55%,#7c3aed);
+    box-shadow:0 10px 24px rgba(37,99,235,.5),inset 0 1px 0 rgba(255,255,255,.5);
+    font-family:Outfit,sans-serif;font-weight:800;font-size:20px}
+  .brand b{font-family:Outfit,sans-serif;font-size:17px;line-height:1.15;display:block;letter-spacing:.01em}
+  .brand span{font-size:12.5px;color:#b9c6ee;display:block;margin-top:2px}
+  .nav-links{margin-left:auto;display:flex;gap:4px}
+  .nav-links a{display:inline-flex;align-items:center;padding:0 14px;border-radius:12px;font-weight:600;font-size:14.5px;color:#dbe6ff}
+  .nav-links a:hover{background:rgba(255,255,255,.12)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:14px;
+    padding:0 20px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-wa{background:linear-gradient(140deg,#2ee06f,#16a34a);color:#04150a;
+    box-shadow:0 12px 28px rgba(34,197,94,.38),inset 0 1px 0 rgba(255,255,255,.55)}
+  .btn-wa:hover{box-shadow:0 14px 34px rgba(34,197,94,.5),inset 0 1px 0 rgba(255,255,255,.55)}
+  .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff;
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .btn-ghost:hover{background:rgba(255,255,255,.16)}
+  .btn svg{flex:0 0 auto}
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:64px 0 30px}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;
+    font-size:13px;font-weight:700;color:#c7f9d8;min-height:36px}
+  .pill i{width:8px;height:8px;border-radius:50%;background:#2ee06f;box-shadow:0 0 0 4px rgba(46,224,111,.22)}
+  h1{font-family:Outfit,sans-serif;font-size:clamp(38px,6vw,62px);line-height:1.04;letter-spacing:-.02em;margin:20px 0 18px;font-weight:800}
+  h1 .grad{background:linear-gradient(92deg,#7dd3fc,#5eead4 55%,#a7f3d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:17.5px;line-height:1.65;color:#c9d6f8;margin:0 0 28px;max-width:34em}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .hero-ctas .btn{padding:0 24px;min-height:54px;font-size:16px;border-radius:16px}
+  .hero-note{margin-top:16px;font-size:13.5px;color:#93a5d8}
+  /* phone mockup */
+  .phone-stage{position:relative;display:flex;justify-content:center;padding:10px 0 26px}
+  .phone{width:min(300px,80vw);border-radius:42px;padding:14px;position:relative;transform:rotate(2.5deg)}
+  .phone-screen{border-radius:32px;padding:22px 18px 18px;background:linear-gradient(165deg,rgba(10,18,48,.72),rgba(8,12,34,.55));
+    border:1px solid rgba(255,255,255,.16);min-height:480px;display:flex;flex-direction:column}
+  .notch{width:92px;height:6px;border-radius:99px;background:rgba(255,255,255,.28);margin:0 auto 20px}
+  .phone-screen .shop{font-family:Outfit,sans-serif;font-weight:800;font-size:20px;line-height:1.2}
+  .phone-screen .town{color:#9db1e6;font-size:13px;margin:4px 0 18px}
+  .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .mini{border-radius:16px;padding:14px 12px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);font-size:13px;font-weight:700;line-height:1.35}
+  .mini svg{display:block;margin-bottom:8px}
+  .mini small{display:block;font-weight:500;color:#a9bce9;font-size:11.5px;margin-top:3px}
+  .phone-wa{margin-top:auto;padding-top:16px}
+  .phone-wa .btn{width:100%;min-height:50px;border-radius:15px}
+  .chip{position:absolute;padding:10px 16px;border-radius:999px;font-weight:700;font-size:13.5px;white-space:nowrap;z-index:2}
+  .chip1{top:34px;left:-6px;transform:rotate(-5deg)}
+  .chip2{bottom:86px;right:-8px;transform:rotate(4deg)}
+  .chip3{bottom:18px;left:2px;transform:rotate(-3deg)}
+  /* ---------- sections ---------- */
+  section{padding:52px 0 8px;scroll-margin-top:92px}
+  .sec-head{max-width:640px;margin-bottom:28px}
+  .sec-head h2{font-family:Outfit,sans-serif;font-size:clamp(28px,4.4vw,40px);line-height:1.12;letter-spacing:-.015em;margin:0 0 10px;font-weight:800}
+  .sec-head p{color:#b9c6ee;font-size:16px;line-height:1.6;margin:0}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{padding:24px 22px;text-align:left;color:#fff;cursor:pointer;font-family:inherit;width:100%;
+    transition:transform .16s ease,border-color .16s ease,background .16s ease}
+  .card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.42)}
+  .card.selected{border-color:#2ee06f;background:linear-gradient(145deg,rgba(46,224,111,.20),rgba(255,255,255,.06))}
+  .card .icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:16px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+  .card h3{font-family:Outfit,sans-serif;font-size:19px;margin:0 0 7px;font-weight:700}
+  .card p{margin:0 0 16px;color:#b9c6ee;font-size:14.5px;line-height:1.55}
+  .card .ask{font-weight:700;font-size:14px;color:#7dd3fc;display:inline-flex;align-items:center;gap:6px}
+  .card.selected .ask{color:#2ee06f}
+  /* message builder */
+  .builder{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden}
+  .builder-left{padding:30px}
+  .builder-left h3{font-family:Outfit,sans-serif;font-size:24px;margin:0 0 8px}
+  .builder-left>p{color:#b9c6ee;line-height:1.6;margin:0 0 22px;font-size:15px}
+  label.f-label{display:block;font-weight:700;font-size:13.5px;margin:0 0 8px;color:#dbe6ff}
+  .chosen{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;font-weight:700;font-size:14.5px;margin-bottom:20px}
+  input[type=text]{width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.28);
+    background:rgba(7,11,29,.45);color:#fff;padding:0 16px;font-size:16px;font-family:inherit;outline:none}
+  input[type=text]::placeholder{color:#7e90c4}
+  input[type=text]:focus{border-color:#38bdf8;box-shadow:0 0 0 3px rgba(56,189,248,.28)}
+  .builder-right{padding:30px;background:rgba(7,11,29,.38);border-left:1px solid rgba(255,255,255,.16);
+    display:flex;flex-direction:column}
+  .bubble{align-self:flex-end;max-width:92%;background:linear-gradient(145deg,#14532d,#166534);
+    border:1px solid rgba(134,239,172,.4);border-radius:18px 18px 4px 18px;padding:16px 18px;
+    font-size:15.5px;line-height:1.6;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+  .bubble .tick{display:block;text-align:right;font-size:12px;color:#86efac;margin-top:8px}
+  .builder-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:24px}
+  .builder-actions .btn{flex:1 1 160px;min-height:52px}
+  .placeholder-note{font-size:12.5px;color:#93a5d8;margin-top:12px;line-height:1.5}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{padding:26px 24px}
+  .step .num{font-family:Outfit,sans-serif;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:13px;
+    display:grid;place-items:center;margin-bottom:16px;color:#04150a;
+    background:linear-gradient(140deg,#5eead4,#2ee06f);box-shadow:0 10px 22px rgba(46,224,111,.35)}
+  .step h3{font-family:Outfit,sans-serif;font-size:19px;margin:0 0 7px}
+  .step p{margin:0;color:#b9c6ee;font-size:14.5px;line-height:1.6}
+  /* visit */
+  .visit{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+  .visit-main{padding:32px}
+  .visit-main h3{font-family:Outfit,sans-serif;font-size:26px;margin:0 0 10px;line-height:1.2}
+  .visit-main p{color:#b9c6ee;line-height:1.65;margin:0 0 24px;font-size:15.5px}
+  .visit-main .btn{min-height:54px;padding:0 26px;font-size:16px;border-radius:16px}
+  .slots{display:grid;gap:16px}
+  .slot{padding:20px 22px;display:flex;gap:16px;align-items:flex-start}
+  .slot .icon{flex:0 0 auto;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22)}
+  .slot b{display:block;font-size:15.5px;margin-bottom:3px}
+  .slot span{color:#a9bce9;font-size:14px;line-height:1.5}
+  /* faq */
+  .faq{display:grid;gap:12px;max-width:780px}
+  details{padding:4px 22px}
+  summary{cursor:pointer;font-weight:700;font-size:16px;padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:24px;font-weight:400;color:#7dd3fc;flex:0 0 auto}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 18px;color:#b9c6ee;line-height:1.65;font-size:15px}
+  /* footer */
+  footer{margin-top:72px;padding:0 0 110px}
+  .foot{padding:28px 30px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+  .foot b{font-family:Outfit,sans-serif;font-size:17px;display:block}
+  .foot span{color:#93a5d8;font-size:13.5px;display:block;margin-top:4px;line-height:1.55;max-width:52em}
+  /* sticky mobile CTA */
+  .sticky-cta{display:none}
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;gap:26px;padding-top:44px}
+    .cards{grid-template-columns:1fr 1fr}
+    .builder,.visit{grid-template-columns:1fr}
+    .builder-right{border-left:none;border-top:1px solid rgba(255,255,255,.16)}
+    .steps{grid-template-columns:1fr}
+    .nav-links{display:none}
+  }
+  @media (max-width:600px){
+    .cards{grid-template-columns:1fr}
+    .brand b{font-size:15px}
+    .brand span{font-size:11.5px}
+    .nav .btn{padding:0 14px;font-size:14px}
+    .nav .btn .wa-long{display:none}
+    .nav .btn .wa-short{display:inline !important}
+    .hero-ctas .btn{flex:1 1 100%}
+    .chip1{left:0}.chip2{right:0}.chip3{left:4px}
+    .builder-left,.builder-right,.visit-main{padding:24px 20px}
+    footer{padding-bottom:128px}
+    .sticky-cta{display:flex;position:fixed;left:14px;right:14px;z-index:60;
+      bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .sticky-cta .btn{flex:1;min-height:56px;font-size:16.5px;border-radius:18px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .card,.btn{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="grid-lines"></div>
+  <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div><div class="orb orb4"></div>
+</div>
+
+<header>
+  <nav class="nav glass" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Aggarwal Mobile and Electronic, Ratia">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span><b>Aggarwal Mobile<br>and Electronic</b><span>Ratia</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#products">Kya milta hai</a>
+      <a href="#kaise">Kaise order karein</a>
+      <a href="#visit">Shop par aayein</a>
+    </div>
+    <a class="btn btn-wa" href="#message" style="margin-left:auto">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+      <span class="wa-long">WhatsApp karein</span><span aria-hidden="true" class="wa-short" style="display:none">WhatsApp</span>
+    </a>
+  </nav>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <span class="pill glass"><i aria-hidden="true"></i> Ratia ki apni mobile shop</span>
+      <h1>Mobile, accessories aur electronics — <span class="grad">sab ek hi dukaan par.</span></h1>
+      <p class="lead">Naya phone lena ho, cover–charger chahiye, ya ghar ke liye electronics — pehle WhatsApp par pooch lo, phir aaram se shop par aao. Bina ghume, bina time waste kiye.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="#message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+          WhatsApp par poochho
+        </a>
+        <a class="btn btn-ghost" href="#products">Kya-kya milta hai ↓</a>
+      </div>
+      <p class="hero-note">Model ka naam ya photo bhej do — availability aur price wahin confirm ho jayegi.</p>
+    </div>
+
+    <div class="phone-stage" aria-hidden="true">
+      <span class="chip glass chip1">Covers &amp; glass</span>
+      <span class="chip glass chip2">Earbuds · Speaker</span>
+      <span class="chip glass chip3">Charger · Cable</span>
+      <div class="phone glass">
+        <div class="phone-screen">
+          <div class="notch"></div>
+          <div class="shop">Aggarwal Mobile<br>and Electronic</div>
+          <div class="town">Ratia</div>
+          <div class="mini-grid">
+            <div class="mini">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.8h3"/></svg>
+              Mobile phones<small>Sabhi range</small>
+            </div>
+            <div class="mini">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-linecap="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="6.5" rx="2"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="2"/></svg>
+              Audio<small>Earbuds, speaker</small>
+            </div>
+            <div class="mini">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.5 13.5H11L9.8 21.5 18.5 10H12z"/></svg>
+              Charging<small>Charger, cable</small>
+            </div>
+            <div class="mini">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fda4af" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="7" width="10" height="10" rx="3"/><path d="M10 7V3.5M14 7V3.5M10 20.5V17M14 20.5V17M12 10v2.4l1.7 1.1"/></svg>
+              Smart watch<small>Wearables</small>
+            </div>
+          </div>
+          <div class="phone-wa">
+            <span class="btn btn-wa">WhatsApp par poochho</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="sec-head">
+      <h2>Kya-kya milta hai?</h2>
+      <p>Jo chahiye, us par tap karo — neeche aapka WhatsApp message khud ban jayega. Price aur availability shop se confirm hogi, yahan koi andaza nahi likha.</p>
+    </div>
+    <div class="cards" id="cards">
+      <button type="button" class="card glass selected" data-item="naya mobile phone" data-label="Mobile Phones">
+        <span class="icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.8h3"/></svg></span>
+        <h3>Mobile Phones</h3>
+        <p>Naya phone lena hai? Apna budget aur pasand batao, options shop se mil jayenge.</p>
+        <span class="ask">Iske baare mein poochho →</span>
+      </button>
+      <button type="button" class="card glass" data-item="cover aur tempered glass" data-label="Covers &amp; Tempered Glass">
+        <span class="icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><circle cx="10" cy="6.5" r="1.4"/><path d="M6 15.5h12"/></svg></span>
+        <h3>Covers &amp; Tempered Glass</h3>
+        <p>Apne phone ke model ke hisaab se cover aur screen guard. Model ka naam bhej do, bas.</p>
+        <span class="ask">Iske baare mein poochho →</span>
+      </button>
+      <button type="button" class="card glass" data-item="charger / cable" data-label="Charger &amp; Cable">
+        <span class="icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.5 13.5H11L9.8 21.5 18.5 10H12z"/></svg></span>
+        <h3>Charger &amp; Cable</h3>
+        <p>Charger kharab ho gaya ya cable toot gayi? Phone ka model batao, sahi wala milega.</p>
+        <span class="ask">Iske baare mein poochho →</span>
+      </button>
+      <button type="button" class="card glass" data-item="earbuds / speaker" data-label="Earbuds &amp; Speaker">
+        <span class="icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fda4af" stroke-width="1.8" stroke-linecap="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="6.5" rx="2"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="2"/></svg></span>
+        <h3>Earbuds &amp; Speaker</h3>
+        <p>Gaane, call ya video ke liye audio. Apni zaroorat batao, options poochh lo.</p>
+        <span class="ask">Iske baare mein poochho →</span>
+      </button>
+      <button type="button" class="card glass" data-item="smart watch" data-label="Smart Watch">
+        <span class="icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fcd34d" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="7" width="10" height="10" rx="3"/><path d="M10 7V3.5M14 7V3.5M10 20.5V17M14 20.5V17M12 10v2.4l1.7 1.1"/></svg></span>
+        <h3>Smart Watch</h3>
+        <p>Roz ke use ke liye smart watch aur wearables. Kaunsi available hai, poochh lo.</p>
+        <span class="ask">Iske baare mein poochho →</span>
+      </button>
+      <button type="button" class="card glass" data-item="electronics item" data-label="Home Electronics">
+        <span class="icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="12.5" rx="2"/><path d="M9.5 21h5M12 17.5V21"/></svg></span>
+        <h3>Home Electronics</h3>
+        <p>Ghar ke liye electronics chahiye? Jo item dhoondh rahe ho, naam bhej kar confirm kar lo.</p>
+        <span class="ask">Iske baare mein poochho →</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- MESSAGE BUILDER -->
+  <section id="message">
+    <div class="sec-head">
+      <h2>Ek tap mein message ready</h2>
+      <p>Upar se item chuno, apna model likho — message taiyaar. Copy karke WhatsApp par bhej do, ya final website mein ye button seedha shop ke number par khulega.</p>
+    </div>
+    <div class="builder glass">
+      <div class="builder-left">
+        <h3>Aapko kya chahiye?</h3>
+        <p>Chuna hua item:</p>
+        <span class="chosen glass" id="chosenLabel">Mobile Phones</span>
+        <label class="f-label" for="modelInput">Phone / item ka model (agar pata hai)</label>
+        <input type="text" id="modelInput" placeholder="Jaise: apne phone ka model yahan likho" autocomplete="off">
+        <p class="placeholder-note">Model nahi pata? Koi baat nahi — khaali chhod do, shop par baat karke decide kar lena.</p>
+      </div>
+      <div class="builder-right">
+        <div class="bubble" aria-live="polite">
+          <span id="bubbleText"></span>
+          <span class="tick">✓✓</span>
+        </div>
+        <div class="builder-actions">
+          <button type="button" class="btn btn-ghost" id="copyBtn">Message copy karo</button>
+          <a class="btn btn-wa" href="#message" id="waBtn" aria-label="WhatsApp button — final website mein shop ke number se judega">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+            WhatsApp par bhejo
+          </a>
+        </div>
+        <p class="placeholder-note" id="waNote">Preview mein WhatsApp number ki jagah khaali rakhi hai — final website mein yahi button seedha shop ke WhatsApp par khulega, message ke saath.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="kaise">
+    <div class="sec-head">
+      <h2>Shop par aane se pehle, confirm kar lo</h2>
+      <p>Teen asaan step — taaki aapko khaali haath wapas na aana pade.</p>
+    </div>
+    <div class="steps">
+      <div class="step glass">
+        <div class="num">1</div>
+        <h3>WhatsApp par batao</h3>
+        <p>Jo chahiye uska naam, model ya photo bhej do. Upar wala message bhi chalega.</p>
+      </div>
+      <div class="step glass">
+        <div class="num">2</div>
+        <h3>Availability confirm karo</h3>
+        <p>Shop se pata chal jayega item hai ya nahi, aur price kya hai — ghar baithe.</p>
+      </div>
+      <div class="step glass">
+        <div class="num">3</div>
+        <h3>Shop par aakar le jao</h3>
+        <p>Confirm hone ke baad Ratia shop par aao, item dekho, pasand aaye to le jao.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section id="visit">
+    <div class="sec-head">
+      <h2>Shop par aayein</h2>
+      <p>Aggarwal Mobile and Electronic, Ratia.</p>
+    </div>
+    <div class="visit">
+      <div class="visit-main glass">
+        <h3>Pehle poochho,<br>phir aao — time bachega.</h3>
+        <p>Koi bhi mobile, accessory ya electronics item chahiye ho to pehle WhatsApp par confirm kar lo. Item ready milega to shop par kaam do minute ka.</p>
+        <a class="btn btn-wa" href="#message">WhatsApp par poochho</a>
+      </div>
+      <div class="slots">
+        <div class="slot glass">
+          <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><b>Shop ka address</b><span>Ratia — pura address aur Google Maps ka link final website mein yahan lagega.</span></div>
+        </div>
+        <div class="slot glass">
+          <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <div><b>Shop ki timing</b><span>Khulne–band hone ka time final website mein yahan aayega.</span></div>
+        </div>
+        <div class="slot glass">
+          <span class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l1.5 4.5L8 10.5a12 12 0 0 0 5.5 5.5l2-2.5L20 15v4a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3 6.2 2 2 0 0 1 5 4z"/></svg></span>
+          <div><b>WhatsApp number</b><span>Shop ka number milte hi saare WhatsApp button usi se jud jayenge.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="sec-head">
+      <h2>Aksar poochhe jaane wale sawaal</h2>
+    </div>
+    <div class="faq">
+      <details class="glass">
+        <summary>Price kaise pata chalegi?</summary>
+        <p>Item ka naam ya model WhatsApp par bhej do. Shop se usi time sahi price aur availability confirm ho jayegi — website par purani ya galat price likhne se ye zyada bharosemand hai.</p>
+      </details>
+      <details class="glass">
+        <summary>Mere phone ka cover / glass milega kya?</summary>
+        <p>Phone ka model bhej kar poochh lo. Model confirm hone par hi sahi cover aur tempered glass milta hai, isliye pehle poochhna hi best hai.</p>
+      </details>
+      <details class="glass">
+        <summary>Shop kahan hai aur timing kya hai?</summary>
+        <p>Shop Ratia mein hai. Pura address, Maps link aur timing final website mein yahan saaf-saaf lagega, taaki customer ko dhoondhna na pade.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot glass">
+      <div>
+        <b>Aggarwal Mobile and Electronic — Ratia</b>
+        <span>Ye sirf ek preview hai, final website nahi. Final website mein aapki shop ki asli photos, WhatsApp number, address, timing aur products lagenge — sab aapke hisaab se customize hoga.</span>
+      </div>
+      <a class="btn btn-ghost" href="#top">Upar jayein ↑</a>
+    </div>
+  </footer>
+</main>
+
+<div class="sticky-cta">
+  <a class="btn btn-wa" href="#message">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+    WhatsApp par poochho
+  </a>
+</div>
+
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var chosenLabel = document.getElementById('chosenLabel');
+  var modelInput = document.getElementById('modelInput');
+  var bubbleText = document.getElementById('bubbleText');
+  var copyBtn = document.getElementById('copyBtn');
+  var waBtn = document.getElementById('waBtn');
+  var waNote = document.getElementById('waNote');
+  var currentItem = 'naya mobile phone';
+
+  function message(){
+    var model = modelInput.value.trim();
+    var text = 'Namaste! Mujhe ' + currentItem + ' chahiye';
+    if (model) text += ' (' + model + ')';
+    text += '. Kya ye shop par available hai? Price bhi bata dijiye.';
+    return text;
+  }
+  function render(){
+    bubbleText.textContent = message();
+  }
+  cards.forEach(function(card){
+    card.addEventListener('click', function(){
+      cards.forEach(function(c){ c.classList.remove('selected'); });
+      card.classList.add('selected');
+      currentItem = card.getAttribute('data-item');
+      chosenLabel.textContent = card.getAttribute('data-label');
+      render();
+      document.getElementById('message').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+  modelInput.addEventListener('input', render);
+  copyBtn.addEventListener('click', function(){
+    var text = message();
+    function done(){
+      copyBtn.textContent = 'Copy ho gaya ✓';
+      setTimeout(function(){ copyBtn.textContent = 'Message copy karo'; }, 2000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e) {}
+      document.body.removeChild(ta);
+    }
+  });
+  waBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    waNote.textContent = 'Preview hai isliye number abhi nahi laga — final website mein ye button seedha shop ke WhatsApp par khulega. Tab tak upar wala message copy karke bhej sakte hain.';
+    waNote.style.color = '#a7f3d0';
+  });
+  render();
+})();
+</script>
+</body>
+</html>
